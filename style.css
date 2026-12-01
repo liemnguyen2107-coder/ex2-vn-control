@@ -471,7 +471,7 @@ button.pimg { border: 0; padding: 0; cursor: zoom-in; font: inherit; color: inhe
 }
 .phone img { display: block; width: 100%; height: auto; aspect-ratio: 1 / 2; object-fit: cover; border-radius: 34px; }
 .phone-box { display: grid; place-items: center; padding: 34px 20px; }
-.phones { position: relative; display: flex; justify-content: center; gap: 0; min-height: 0; }
+.phones { position: relative; display: flex; justify-content: center; gap: 0; min-height: 0; align-items: flex-start; }
 .phones .phone { width: min(250px, 46%); }
 .phones .phone.p2 { margin: 56px 0 0 -26px; transform: rotate(4deg); }
 .phones .phone:first-child { transform: rotate(-3deg); }
@@ -558,3 +558,12 @@ button.pimg { border: 0; padding: 0; cursor: zoom-in; font: inherit; color: inhe
 .wide-feature .ticks { display: grid; grid-template-columns: 1fr 1fr; column-gap: 40px; }
 .wide-feature .copy + .rv { margin-top: 28px; }
 @media (max-width: 720px) { .wide-feature .ticks { grid-template-columns: 1fr; } }
+
+/* Hai ảnh cạnh nhau (bản 1.4.0) */
+.shots3.shots2 { grid-template-columns: 1fr 1fr; margin-top: 28px; }
+@media (max-width: 920px) { .shots3.shots2 { grid-template-columns: 1fr; } .shots3.shots2 figure { max-width: none; } }
+
+/* Thẻ "Mới" có hình */
+.moi-card { padding: 14px 14px 20px; }
+.moi-card .moi-img { display: block; width: 100%; height: auto; aspect-ratio: 2 / 1; object-fit: cover; border-radius: 14px; border: 1px solid rgba(255,255,255,.1); margin-bottom: 16px; background: #05080f; }
+.moi-card h3, .moi-card p { padding: 0 6px; }
